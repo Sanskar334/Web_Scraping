@@ -36,7 +36,7 @@ def save_to_db(company_name, emails, cleaned):
                         Name VARCHAR(255),
                         Email VARCHAR(255),
                         Phone_Number VARCHAR(50),
-                        UNIQUE(Email, Phone_Number) '''Unique keyword make sures that no duplicate rows are created.'''
+                        UNIQUE(Email, Phone_Number)
 );
 """)
             for email, number in zip(emails, cleaned):
